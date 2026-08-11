@@ -26,14 +26,18 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-            <div className="rounded-xl border border-base-700 bg-base-900/60 p-4 lg:col-span-2">
-              <h2 className="mb-2 text-sm font-semibold text-slate-200">7-Day Portfolio Risk Trend</h2>
-              <RiskTrendChart data={riskHistory} />
-            </div>
-            <div className="rounded-xl border border-base-700 bg-base-900/60 p-4">
+            <div className="min-w-0 rounded-xl border border-base-700 bg-base-900/60 p-4 lg:col-span-2">
+                <h2 className="mb-2 text-sm font-semibold text-slate-200">7-Day Portfolio Risk Trend</h2>
+                <div style={{ height: 220 }}>
+                <RiskTrendChart data={riskHistory} />
+               </div>
+              </div>
+                <div className="min-w-0 rounded-xl border border-base-700 bg-base-900/60 p-4">
               <h2 className="mb-2 text-sm font-semibold text-slate-200">Alerts by Type</h2>
+              <div style={{ height: 220 }}>
               <AlertsByTypeChart data={alertsByType} />
-            </div>
+              </div>
+              </div>
           </div>
 
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
